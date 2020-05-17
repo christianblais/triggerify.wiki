@@ -9,4 +9,4 @@ A rule is constructed of 3 distinct segments:
 
 With these blocks, it is possible to create the desired workflow that best suit your needs.
 
-To help get started, [consult some of the examples](/christianblais/triggerify/wiki/Examples).
+Consult some of the [examples](/christianblais/triggerify/wiki/Examples).
