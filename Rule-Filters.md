@@ -40,21 +40,3 @@ In the case of a list, when using the `+` or `*` operator in the field section, 
 Value the event attribute will be compared to.
 
 [back to index](/christianblais/triggerify/wiki)
-
-
-
-
-
-
-
-
-
-
-
-* Field: 
-* Value: `Equals`
-* Value: `true`
-
-* Field: `line_items[0].requires_shipping`
-* Value: "Equals"
-* Value: `true`
