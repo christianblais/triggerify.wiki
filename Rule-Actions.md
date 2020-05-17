@@ -3,7 +3,7 @@
 Actions are the desired behaviour when a store event occurs.
 
 List of available behaviours:
-- Add a tag to a Shopify resource
+- [Add a tag to a Shopify resource](/christianblais/triggerify/wiki/Rule-Action-Shopify-Tag)
 - Send a Datadog event
 - Send a message on Slack
 - Send a SMS (via Twillio)

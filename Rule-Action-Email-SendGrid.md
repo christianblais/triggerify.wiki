@@ -58,4 +58,4 @@ Example:
 New customer account created for {{ first_name }} {{ last_name }} ({{ email }})
 ```
 
-[back to rules](/christianblais/triggerify/wiki/Rules)
+[back to rules](/christianblais/triggerify/wiki/Actions)
