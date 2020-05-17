@@ -8,7 +8,7 @@ List of available behaviours:
 - Send a message on Slack
 - Send a SMS (via Twillio)
 - Send a tweet
-- Send an email (Test only)
-- Send an email (via SendGrid)
+- [Send an email (Test only)](/christianblais/triggerify/wiki/Rule-Action-Email-Test)
+- [Send an email (via SendGrid)](/christianblais/triggerify/wiki/Rule-Action-Email-SendGrid)
 
 [back to rules](/christianblais/triggerify/wiki/Rules)
