@@ -1,4 +1,4 @@
-# Filters
+# Rule Filters
 
 Filters are optional. 
 

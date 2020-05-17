@@ -1,6 +1,6 @@
-# Base
+# Rule Foundation
 
-The foundations of a rule.
+The core building block of a rule.
 
 ## Name
 

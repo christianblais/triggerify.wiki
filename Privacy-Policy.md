@@ -1,4 +1,4 @@
-# Triggerify Privacy Policy
+# Privacy Policy
 
 Triggerify "the App” provides webhook reaction controls "the Service" to merchants who use Shopify to power their stores. This Privacy Policy describes how personal information is collected, used, and shared when you install or use the App in connection with your Shopify-supported store.
 

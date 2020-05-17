@@ -1,4 +1,4 @@
-# Actions
+# Rule Actions
 
 Actions are the desired extra behaviour attached to store events.
 

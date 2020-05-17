@@ -2,7 +2,7 @@
 
 The following examples showcase common use cases.
 
-The actions specific configurations are left out and can be found at the [action](/christianblais/triggerify/wiki/Rules-Actions) help page.
+The actions specific configurations are left out and can be found at the [action](/christianblais/triggerify/wiki/Rule-Actions) help page.
 
 
 ## On order, send an email
