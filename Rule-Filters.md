@@ -39,4 +39,4 @@ In the case of a list, when using the `+` or `*` operator in the field section, 
 
 Value the event attribute will be compared to.
 
-[back to index](/christianblais/triggerify/wiki)
+[back to rules](/christianblais/triggerify/wiki/Rules)

@@ -57,5 +57,4 @@ Filter #1:
 
 Action: Send an tweet
 
-
-[back to index](/christianblais/triggerify/wiki)
+[back to home](/christianblais/triggerify/wiki)

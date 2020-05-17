@@ -11,4 +11,4 @@ List of available behaviours:
 - Send an email (Test only)
 - Send an email (via SendGrid)
 
-[back to index](/christianblais/triggerify/wiki)
+[back to rules](/christianblais/triggerify/wiki/Rules)
