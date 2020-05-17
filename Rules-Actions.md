@@ -1,4 +1,4 @@
-# Action
+# Actions
 
 Actions are the desired extra behaviour attached to store events.
 
@@ -34,4 +34,4 @@ TODO
 TODO
 
 
-[back to index](/)
+[back to index](/christianblais/triggerify/wiki)

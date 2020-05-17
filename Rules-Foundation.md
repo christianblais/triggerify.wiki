@@ -14,4 +14,4 @@ The events you're listening to will influence the payload you have access to, he
 
 The list of Shopify topics and their content can be looked up in the [Shopify documentation](https://shopify.dev/docs/admin-api/rest/reference/events/webhook) under "List of supported webhook events and topics".
 
-[back to index](/)
+[back to index](/christianblais/triggerify/wiki)

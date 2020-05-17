@@ -1,4 +1,4 @@
-# Filter
+# Filters
 
 Filters are optional. 
 
@@ -39,7 +39,7 @@ In the case of a list, when using the `+` or `*` operator in the field section, 
 
 Value the event attribute will be compared to.
 
-[back to index](/)
+[back to index](/christianblais/triggerify/wiki)
 
 
 
