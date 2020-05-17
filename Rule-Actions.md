@@ -1,37 +1,14 @@
 # Rule Actions
 
-Actions are the desired extra behaviour attached to store events.
+Actions are the desired behaviour when a store event occurs.
 
-The following is the list of available behaviours.
-
-
-## Add a tag to a Shopify resource
-
-TODO
-
-## Send a Datadog event
-
-TODO
-
-## Send a message on Slack
-
-TODO
-
-## Send a SMS (via Twillio)
-
-TODO
-
-## Send a tweet
-
-TODO
-
-## Send an email (Test only)
-
-TODO
-
-## Send an email (via SendGrid)
-
-TODO
-
+List of available behaviours:
+- Add a tag to a Shopify resource
+- Send a Datadog event
+- Send a message on Slack
+- Send a SMS (via Twillio)
+- Send a tweet
+- Send an email (Test only)
+- Send an email (via SendGrid)
 
 [back to index](/christianblais/triggerify/wiki)
