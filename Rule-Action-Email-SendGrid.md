@@ -36,12 +36,12 @@ test1@example.com,test2@example.com,test3@example.com
 
 ### Email address this email is sent from
 
-You can add a single recipient by entering his email.
-
 Example:
 ```
 my.name@something.com
 ```
+
+In order for Sendgrid to work, this email need to be validated beforehand. This can be done at https://app.sendgrid.com/settings/sender_auth.
 
 ### Title of the email
 
