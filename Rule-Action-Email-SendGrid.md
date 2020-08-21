@@ -18,7 +18,7 @@ When asking for "API Key Permissions", a "Restricted access" with the "Mail Send
 
 Copy this key and save it somewhere safe. It can only be accessed once when it is being created. If you lost it do not worry, simply create a new api key.
 
-It is important to authorize your From address in sendgrid via https://app.sendgrid.com/settings/sender_auth
+It is important to authorize your From address in Sendgrid via https://app.sendgrid.com/settings/sender_auth
 
 A successful Sendgrid integration will show delivered emails at https://app.sendgrid.com/email_activity.
 
