@@ -4,7 +4,7 @@ The email SendGrid integration allow delivery of emails via their platform.
 
 Recipient and content of said emails can be customized.
 
-Their free plan allow for delivery of 100/day.
+**Sendgrid is free up to 100 email a day.**
 
 ## Configuration
 
